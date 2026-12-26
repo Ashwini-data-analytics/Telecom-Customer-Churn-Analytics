@@ -1,0 +1,5 @@
+"partner","dependents","total_customers","churned_customers","churn_rate"
+"No","No",3280,1123,34.24
+"Yes","No",1653,420,25.41
+"No","Yes",361,77,21.33
+"Yes","Yes",1749,249,14.24

@@ -1,0 +1,8 @@
+Validation,Original,Cleaned
+Total Rows,7043,7043
+Total Columns,21,21
+TotalCharges Data Type,str,float64
+TotalCharges Missing Values,0,0
+TotalCharges Blank Strings,11,0
+Duplicate Rows,0,0
+Duplicate Customer IDs,0,0

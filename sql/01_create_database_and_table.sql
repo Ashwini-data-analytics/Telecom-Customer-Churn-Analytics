@@ -1,0 +1,11 @@
+
+-- Project: Telecom Customer Churn Analytics
+-- File: 01_create_database_and_table.sql
+--
+-- Purpose:
+-- Database and telecom_customers table creation.
+--
+-- Note:
+-- Database and table were created earlier in pgAdmin.
+-- The original CREATE DATABASE and CREATE TABLE statements
+-- were not included in the current SQL script.

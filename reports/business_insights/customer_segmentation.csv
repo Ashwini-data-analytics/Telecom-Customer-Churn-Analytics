@@ -1,0 +1,17 @@
+Tenure_Segment,Charge_Segment,Total_Customers,Churned_Customers,Churn_Rate
+New Customers,Low Charge,606,136,22.442244224422442
+New Customers,Medium Charge,529,228,43.10018903591683
+New Customers,High Charge,833,508,60.984393757503
+New Customers,Very High Charge,218,165,75.68807339449542
+Developing Customers,Low Charge,255,12,4.705882352941177
+Developing Customers,Medium Charge,214,49,22.897196261682243
+Developing Customers,High Charge,367,131,35.694822888283376
+Developing Customers,Very High Charge,188,102,54.25531914893617
+Established Customers,Low Charge,351,8,2.2792022792022792
+Established Customers,Medium Charge,285,34,11.929824561403509
+Established Customers,High Charge,520,132,25.384615384615383
+Established Customers,Very High Charge,438,151,34.47488584474886
+Long-Term Customers,Low Charge,441,6,1.3605442176870748
+Long-Term Customers,Medium Charge,237,17,7.172995780590717
+Long-Term Customers,High Charge,666,38,5.7057057057057055
+Long-Term Customers,Very High Charge,895,152,16.983240223463685

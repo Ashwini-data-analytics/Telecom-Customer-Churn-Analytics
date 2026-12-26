@@ -1,0 +1,13 @@
+tenure_group,Contract,Total_Customers,Churned_Customers,Churn_Rate
+0-12 Months,Month-to-month,1994,1024,51.35406218655968
+0-12 Months,One year,124,13,10.483870967741936
+0-12 Months,Two year,68,0,0.0
+13-24 Months,Month-to-month,737,278,37.720488466757125
+13-24 Months,One year,197,16,8.121827411167512
+13-24 Months,Two year,90,0,0.0
+25-48 Months,Month-to-month,802,264,32.917705735660846
+25-48 Months,One year,518,55,10.617760617760617
+25-48 Months,Two year,274,6,2.18978102189781
+49-72 Months,Month-to-month,342,89,26.023391812865498
+49-72 Months,One year,634,82,12.933753943217665
+49-72 Months,Two year,1263,42,3.32541567695962
