@@ -66,7 +66,9 @@ The 11 blank `TotalCharges` records were associated with customers having zero t
 
 ### Step 3: Exploratory Data Analysis
 
-Performed customer churn analysis using Pandas, NumPy, Matplotlib, and Seaborn.
+Performed exploratory data analysis using Pandas, Matplotlib, and Seaborn.
+
+NumPy was used during data cleaning for handling missing values and numerical data preparation.
 
 Analysis included:
 
@@ -96,7 +98,13 @@ SQL techniques included:
 - Conditional aggregation
 - Customer segment analysis
 
-The SQL folder contains three scripts:
+Three SQL scripts are included:
+
+1. `01_create_database_and_table.sql` – Documents the database and table setup previously completed in pgAdmin.
+2. `02_data_validation.sql` – Contains SQL queries for data quality and validation checks.
+3. `03_business_analysis.sql` – Contains business analysis queries for customer churn and retention insights.
+
+The PostgreSQL database and `telecom_customers` table were created earlier through pgAdmin.
 
 - `01_create_database_and_table.sql` — documents the database and table setup performed earlier in pgAdmin; the current script is a setup note, not an executable creation script.
 - `02_data_validation.sql` — data validation queries.
@@ -277,21 +285,15 @@ Project_02_Telecom_Customer_Churn_Analytics/
 │
 ├── reports/
 │   ├── business_insights/
-│   │   └── Business_Decisions_and_Recommendations.md
-│   │
 │   ├── charts/
 │   ├── data_quality/
 │   ├── Excel/
-│   │   └── Telecom_Customer_Churn_Analysis_Formatted.xlsx
-│   │
 │   ├── power_BI/
 │   │   └── documentation/
 │   │       └── README_POWER_BI.md
-│   │
+│   ├── presentation/
 │   ├── screenshots/
-│   ├── sql_analysis/
-│   └── presentation/
-│       └── Telecom_Customer_Churn_Analytics_Presentation.pptx
+│   └── sql_analysis/
 │
 ├── .gitignore
 ├── requirements.txt
